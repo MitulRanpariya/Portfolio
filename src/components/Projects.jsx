@@ -9,7 +9,7 @@ const projects = [
     tech: ['Java', 'Spring Boot', 'React', 'MongoDB', 'Docker', 'Node.js'],
     accent: 'neon-blue',
     period: 'Apr 2026 – Jun 2026',
-    link: 'https://github.com/MitulRanpariya',
+    link: 'https://github.com/MitulRanpariya/Online-Judge',
   },
   {
     title: 'Cloud Share',
