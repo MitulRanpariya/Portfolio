@@ -224,7 +224,7 @@ export default function CPStats() {
         {
           name: 'LeetCode',
           icon: SiLeetcode,
-          badge: data.lcRating >= 2200 ? 'Guardian Badge' : 'Knight Badge',
+          badge: data.lcRating >= 2130 ? 'Guardian Badge' : 'Knight Badge',
           maxRating: data.lcRating,
           ratingMax: 3000,
           highlight: `Global Rank ${data.lcGlobalRank} — Top ${data.lcPercentage}%`,
